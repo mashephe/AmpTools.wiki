@@ -4,7 +4,7 @@ Information about downloading and compiling the package appears below.
 
 Precompiled binaries of AmpTools are not distributed on this site.  Please use the link below to download the latest release of the source code.
 
-* [http://sourceforge.net/projects/amptools/files/AmpTools_v0.9.2.tgz/download AmpTools_v0.9.2.tgz]
+* [AmpTools_v0.9.2.tgz](https://github.com/mashephe/AmpTools/releases/download/v0.9.2/AmpTools_v0.9.2.tgz)
 
 This package contains three different modules:
 
