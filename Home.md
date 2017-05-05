@@ -8,10 +8,7 @@ In order to handle large data sets that are anticipated from the next generation
 
 ## Getting Started 
 
-The best way to get started with AmpTools is to [[Installation | download and install]] the package and work with the provided Tutorials.  The Dalitz tutorial inside of the Tutorials directory provides a complete example of how to use AmpTools for a variety of different analysis tasks.
+The best way to get started with AmpTools is to [[download and install | Installation]] the package and work with the provided Tutorials.  The Dalitz tutorial inside of the Tutorials directory provides a complete example of how to use AmpTools for a variety of different analysis tasks.
 
 ## Additional Information
 
-* [[Installation]]
-* Documentation
-** [http://amptools.sourceforge.net/doxygen Class Reference]
