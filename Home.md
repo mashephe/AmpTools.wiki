@@ -12,3 +12,5 @@ The best way to get started with AmpTools is to [[download and install | Install
 
 ## Additional Information
 
+* [[Installation]]
+* [Doxygen Class Reference](https://mashephe.github.io/AmpTools/)
